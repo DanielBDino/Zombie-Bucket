@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "zombie_in_a_bucket",
+  "version": "${version}",
+  "name": "Zombie in a Bucket",
+  "description": "Capture and release vanilla zombie-family mobs using the normal Minecraft bucket.",
+  "authors": ["Mod project created with ChatGPT"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.zombiebucket.ZombieBucketMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
